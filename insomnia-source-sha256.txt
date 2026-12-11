@@ -1,0 +1,12 @@
+Insomnia review references
+core@13.2.0 commit 3363e459655ff7a06cf17d219e60903dc0a028c0
+core@13.5.0 commit 69daa66f21d733c7eca583f4ee36cc21526c9691
+
+1407b3be9a34b2064d27c45b05ca34117256fd691dad45779b3a757e2ad9c776  insomnia-security-advisory.md
+
+bbeb4ac87ae916c8f176c8294f0d2eaf4c9fdc0e57911c9c1fa799020cb681a8  core@13.2.0:packages/insomnia/src/main/ipc/secret-storage.ts
+4f737c2e2a5954bb5bcbbca224327839e6629c6495a41cd39f2885a2daf3df5c  core@13.5.0:packages/insomnia/src/main/ipc/secret-storage.ts
+de98d01ec4b922c165a4e2415aeb1ae882746ed8012ea4c98274bb8c8a8b04a1  core@13.5.0:packages/insomnia/src/ui/hooks/use-konnect-sync.ts
+777569ae84ed11a9d27748e4862d804105b94817177fae7f4c4591b40acfccfe  core@13.5.0:packages/insomnia-data/src/models/user-session.ts
+dda9c65efd27195894c0d5bb94170295f8677425381ce9bdab8666cba8d7f6ec  core@13.5.0:packages/insomnia-data/node-src/database/field-encryption/model-paths.test.ts
+
